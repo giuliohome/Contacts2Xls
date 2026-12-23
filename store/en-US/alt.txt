@@ -1,0 +1,12 @@
+icon: A person split in two: round on the left, made of cells on the right
+featureGraphic: The words Phone and .xlsx side by side, with an arrow each way
+1: The first screen: the contacts on the phone, the Excel file and the recent files
+2: The phone book with three contacts picked for the file
+3: An open file: each row says whether it is new or already there
+4: The form to fix the name, the number and the type of a row
+5: The contacts just added, with the button to undo the import
+6: The page that explains how the app works, in the dark theme
+tablet 1: The first screen on a tablet: the contacts, the Excel file and the recent files
+tablet 2: The phone book on the left and, on the right, the rows the file will have
+tablet 3: The phone on the left and the file on the right: each row shows what will change
+tablet 4: The contacts just added, next to the rows of the file they come from

@@ -1,0 +1,8 @@
+Riscritta da capo.
+• Un aspetto tutto nuovo, chiaro e scuro, anche per i tablet
+• File .xlsx oltre ai .xls
+• Scegli tu chi esportare e in quale cartella
+• Prima di importare vedi che cosa cambia, riga per riga, e dopo puoi annullare
+• L'importazione aggiunge soltanto: non sovrascrive più i contatti
+• Apre anche i fogli fatti da altri
+• Le righe si correggono direttamente nell'app

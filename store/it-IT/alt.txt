@@ -1,0 +1,12 @@
+icon: Una persona divisa in due: tonda a sinistra, fatta di celle a destra
+featureGraphic: Le parole Telefono e .xlsx una accanto all'altra, con una freccia per ogni verso
+1: La prima schermata: i contatti del telefono, il file di Excel e i file recenti
+2: La rubrica con tre contatti scelti, pronti per il file
+3: Un file aperto: di ogni riga si vede se è nuova o se c'è già
+4: Il modulo per correggere il nome, il numero e il tipo di una riga
+5: I contatti appena aggiunti, con il pulsante per annullare l'importazione
+6: La pagina che spiega come funziona l'app, con il tema scuro
+tablet 1: La prima schermata su un tablet, con i contatti, il file di Excel e i file recenti
+tablet 2: La rubrica a sinistra e, a destra, le righe che avrà il file
+tablet 3: Il telefono a sinistra e il file a destra: di ogni riga si vede che cosa cambia
+tablet 4: I contatti appena aggiunti, accanto alle righe del file da cui vengono

@@ -1,0 +1,8 @@
+Rewritten from scratch.
+• A brand new look, light and dark, for tablets too
+• .xlsx files as well as .xls
+• You choose who to export, and in which folder
+• Before importing you see what will change, row by row, and afterwards you can undo it
+• Importing only adds: it no longer overwrites your contacts
+• It also opens sheets made by others
+• You can fix the rows right in the app

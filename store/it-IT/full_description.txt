@@ -1,0 +1,21 @@
+Contacts2Xls copia i contatti del telefono in un foglio di calcolo, e da un foglio li riporta nel telefono. Serve per averne una copia, per sistemarli con calma al computer, o per mettere in rubrica un elenco già pronto.
+
+Dal telefono al file
+Scegli chi esportare, oppure esporta tutti. Il file può essere .xlsx, per Excel, Fogli Google e LibreOffice, o .xls per i programmi più vecchi. Lo salvi nella cartella che vuoi e da lì lo apri o lo condividi. Nel telefono non cambia nulla.
+
+Dal file al telefono
+Apri un foglio, anche se l'ha fatto qualcun altro: basta una colonna con i nomi e una con i numeri. Prima di importare vedi, riga per riga, che cosa succede:
+• chi è nuovo ed entra in rubrica
+• chi hai già, ma con un numero in più
+• che cosa va controllato, come un numero già salvato con un altro nome o una riga ripetuta
+• chi c'è già, e resta com'è
+
+Scegli le righe e importi. L'app aggiunge soltanto: nessun contatto viene cambiato o cancellato. E se ci ripensi, annulli l'importazione.
+
+Le correzioni
+Le righe del file si possono aggiungere, correggere e togliere anche dal telefono, senza un altro programma.
+
+La privacy
+L'app non ha il permesso di usare internet, ed è Android a garantirlo. I contatti stanno solo nel telefono e nei file che salvi. Non c'è pubblicità, non ci sono statistiche e non serve un account.
+
+Contacts2Xls è un progetto personale e il codice è aperto: github.com/giuliohome/Contacts2Xls

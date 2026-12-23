@@ -1,0 +1,21 @@
+Contacts2Xls copies the contacts on your phone to a spreadsheet, and from a spreadsheet back to your phone. Use it to keep a copy, to tidy them up on a computer, or to add a list you already have to your phone book.
+
+From the phone to the file
+Pick who to export, or export everyone. The file can be .xlsx, for Excel, Google Sheets and LibreOffice, or .xls for older programs. You save it in the folder you like, and from there you can open it or share it. Nothing changes on your phone.
+
+From the file to the phone
+Open a sheet, even one made by someone else: all it needs is a column with names and one with numbers. Before importing you see, row by row, what will happen:
+• who is new and will enter your phone book
+• who you already have, but with one more number
+• what needs a check, such as a number already saved under another name, or a repeated row
+• who is already there, and stays as they are
+
+Pick the rows and import them. The app only adds: no contact is changed or deleted. And if you change your mind, you can undo the import.
+
+Corrections
+You can add, fix and remove the rows of a file right on your phone, without another program.
+
+Privacy
+The app has no permission to use the internet, and Android enforces it. Your contacts stay on your phone and in the files you save. There are no ads, no statistics and no account to create.
+
+Contacts2Xls is a personal project and its code is open: github.com/giuliohome/Contacts2Xls

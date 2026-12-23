@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<title>La grafica per Google Play</title>
+<!--
+  Disegna una tavola alla volta, per esempio boards.html?board=phoneScreenshots/1&lang=it-IT.
+  Le esporta tutte render.py. Caratteri e icona sono quelli dell'app, presi dalle sue risorse.
+-->
+<style>
+@font-face { font-family: "Big Shoulders"; font-weight: 400; src: url("../app/src/main/res/font/big_shoulders_regular.ttf"); }
+@font-face { font-family: "Big Shoulders"; font-weight: 700; src: url("../app/src/main/res/font/big_shoulders_bold.ttf"); }
+@font-face { font-family: "National Park"; font-weight: 700; src: url("../app/src/main/res/font/national_park_bold.ttf"); }
+
+:root { --phone: #FFCF1F; --on-phone: #2A1D00; --file: #00553A; --file-dark: #0E7853; }
+* { box-sizing: border-box; margin: 0; }
+body { overflow: hidden; }
+.board { position: relative; overflow: hidden; }
+
+/* Uno scatto: il titolo sta su una sponda, e la schermata dell'altra ci entra con un angolo tondo, come nell'app. */
+.phone-screen { width: 1080px; height: 1920px; }
+.phone-screen h1 { position: absolute; left: 56px; font-weight: 700; white-space: pre; }
+.on-file { background: var(--file); }
+.on-file.dark { background: var(--file-dark); }
+.on-file h1 { top: 50px; font: 700 142px/1 "Big Shoulders"; color: #fff; }
+.on-phone { background: var(--phone); }
+.on-phone h1 { top: 64px; font: 700 108px/1.1 "National Park"; letter-spacing: -.01em; color: var(--on-phone); }
+/* Lo scatto è alto 1636: se ne vanno la barra in alto e quella in basso, 48 per una. */
+.app { position: absolute; left: 0; top: 380px; width: 1080px; height: 1540px; background-size: 1080px 1636px; background-position: 0 -48px; }
+.on-file .app { border-top-right-radius: 64px; }
+.on-phone .app { border-top-left-radius: 64px; }
+
+/* L'immagine larga in testa alla scheda. */
+.feature { width: 1024px; height: 500px; background: var(--phone); }
+.feature svg { position: absolute; inset: 0; }
+.feature p { position: absolute; white-space: pre; font-weight: 700; }
+.feature .phone { left: 44px; top: 34px; font: 700 176px/1 "National Park"; letter-spacing: -.02em; color: var(--on-phone); }
+.feature .file { left: 276px; top: 238px; font: 700 270px/1 "Big Shoulders"; color: #fff; }
+
+.icon, .icon svg { display: block; width: 512px; height: 512px; }
+</style>
+<body></body>
+<script>
+const SHOTS = [
+  { shot: 'home', on: 'on-file', 'it-IT': 'La rubrica in\nExcel, e ritorno', 'en-US': 'Your contacts in\nExcel, and back' },
+  { shot: 'pick', on: 'on-file', 'it-IT': 'Scegli chi\nmettere nel file', 'en-US': 'Pick who\ngoes in the file' },
+  { shot: 'file', on: 'on-phone', 'it-IT': 'Prima vedi\nche cosa cambia', 'en-US': 'First, see what\nwill change' },
+  { shot: 'edit', on: 'on-phone', 'it-IT': 'Correggi le righe\nsul telefono', 'en-US': 'Fix the rows\non your phone' },
+  { shot: 'result', on: 'on-file', 'it-IT': 'Ci ripensi?\nAnnulli tutto', 'en-US': 'Not sure?\nUndo it all' },
+  { shot: 'about', on: 'on-file dark', 'it-IT': 'Funziona\nsenza internet', 'en-US': 'It works without\nthe internet' },
+];
+
+const query = new URLSearchParams(location.search);
+const lang = query.get('lang') ?? 'it-IT';
+const [kind, number] = (query.get('board') ?? 'phoneScreenshots/1').split('/');
+
+function phoneScreenshots({ shot, on, [lang]: title }) {
+  return `<div class="board phone-screen ${on}"><h1>${title}</h1><div class="app" style="background-image: url(raw/${lang}/${shot}.png)"></div></div>`;
+}
+
+/** Le due sponde, e una freccia per ogni verso. */
+function featureGraphic() {
+  const word = { 'it-IT': 'Telefono', 'en-US': 'Phone' }[lang];
+  const right = { 'it-IT': 800, 'en-US': 660 }[lang], left = 224, middle = 250, round = 56;
+  const shore = `M${right} 0H1024V500H${left}V${middle + round}a${round} ${round} 0 0 1 ${round} ${-round}H${right - round}a${round} ${round} 0 0 0 ${round} ${-round}Z`;
+  const arrow = (x, y, way, color) => `<path transform="translate(${x} ${y}) scale(${5.6 * way} 5.6)" d="M-9 0H8M1.5-7 8.5 0 1.5 7" fill="none" stroke="${color}" stroke-width="2.6"/>`;
+  return `<div class="board feature"><svg viewBox="0 0 1024 500"><path fill="#00553A" d="${shore}"/>${arrow((right + 1024) / 2, 125, 1, '#fff')}${arrow(left / 2, 375, -1, '#2A1D00')}</svg>
+    <p class="phone">${word}</p><p class="file">.xlsx</p></div>`;
+}
+
+/** L'icona dell'app, com'è dentro la maschera di Android: dei 108 dp di lato se ne vedono 72. */
+async function icon() {
+  const layers = await Promise.all(['background', 'foreground'].map((layer) => drawable(`../app/src/main/res/drawable/ic_launcher_${layer}.xml`)));
+  return `<div class="board icon"><svg viewBox="18 18 72 72">${layers.join('')}</svg></div>`;
+}
+
+/** Un disegno vettoriale di Android, in SVG. Conosce solo quello che c'è nelle icone: gruppi, riempimenti e tratti. */
+function drawable(path) {
+  const android = 'http://schemas.android.com/apk/res/android';
+  const svg = (node) => {
+    const value = (name) => node.getAttributeNS(android, name);
+    const inside = [...node.children].map(svg).join('');
+    if (node.tagName === 'group') return `<g transform="translate(${value('translateX') || 0} ${value('translateY') || 0}) scale(${value('scaleX') || 1} ${value('scaleY') || 1})">${inside}</g>`;
+    if (node.tagName === 'path') return `<path d="${value('pathData')}" fill="${value('fillColor') || 'none'}" stroke="${value('strokeColor') || 'none'}" stroke-width="${value('strokeWidth') || 0}"/>`;
+    return inside;
+  };
+  return new Promise((resolve, reject) => {
+    const request = new XMLHttpRequest();
+    request.open('GET', path);
+    request.onload = () => resolve(svg(new DOMParser().parseFromString(request.responseText, 'text/xml').documentElement));
+    request.onerror = reject;
+    request.send();
+  });
+}
+
+const boards = { phoneScreenshots: () => phoneScreenshots(SHOTS[number - 1]), featureGraphic, icon };
+Promise.resolve(boards[kind]()).then((html) => { document.body.innerHTML = html; });
+</script>
+</html>
