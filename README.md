@@ -69,3 +69,9 @@ the home screens where people put it.
 the whole phone book has to be declared in Play Console: the system contact picker stops at 100 contacts, too few for an
 export. From [38](https://developer.android.com/blog/posts/reliable-way-to-add-and-edit-contacts-android), an import
 needs the new `MANAGE_CONTACTS` access.
+
+## License
+
+The code is under the [MIT license](LICENSE). The fonts, Big Shoulders and National Park, are under the SIL Open Font
+License, and JExcelApi is under the GNU LGPL: the texts are in `app/src/main/res/raw/`, and the app shows them under
+*Licenses*. The Gradle wrapper is under the Apache License 2.0.
