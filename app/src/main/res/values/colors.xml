@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Il giallo del telefono, come in Theme.kt. -->
+    <color name="window_background">#FFCF1F</color>
+</resources>

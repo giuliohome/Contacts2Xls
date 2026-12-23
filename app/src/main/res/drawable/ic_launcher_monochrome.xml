@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Per le icone a tema di Android, che ne usano solo la sagoma. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M52,30a11,11 0,0 0,0 22zM52,56a22,22 0,0 0,-22 22h22z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M55,30h10v10h-10zM55,42h10v10h-10zM55,56h10v10h-10zM67,56h10v10h-10zM55,68h10v10h-10zM67,68h10v10h-10z" />
+</vector>

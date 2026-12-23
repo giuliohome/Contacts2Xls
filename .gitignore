@@ -1,5 +1,6 @@
 # Gradle files
 .gradle/
+.kotlin/
 build/
 bin/
 gen/
@@ -14,7 +15,9 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
+*.aab
 *.apk
+mapping.txt
 output.json
 
 # IntelliJ

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fino ad Android 11 l'icona all'avvio si vede solo dentro un cerchio, largo due terzi: così ci sta tutta. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@mipmap/ic_launcher"
+    android:inset="16.7%" />

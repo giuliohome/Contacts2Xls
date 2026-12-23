@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dappertutto -->
+    <string name="back">Indietro</string>
+    <string name="cancel">Annulla</string>
+    <string name="done">Fatto</string>
+    <string name="got_it">Ho capito</string>
+    <string name="more">Altre opzioni</string>
+    <string name="share">Condividi</string>
+    <string name="share_file">Condividi %1$s</string>
+    <string name="save">Salva</string>
+    <string name="save_copy">Salva una copia</string>
+    <string name="change">Cambia</string>
+    <string name="unnamed">Senza nome</string>
+
+    <!-- Schermata iniziale -->
+    <string name="how_it_works">Come funziona</string>
+    <string name="phone">Telefono</string>
+    <plurals name="phone_count">
+        <item quantity="one">%d contatto in rubrica</item>
+        <item quantity="many">%d contatti in rubrica</item>
+        <item quantity="other">%d contatti in rubrica</item>
+    </plurals>
+    <string name="phone_closed">I contatti di questo telefono</string>
+    <string name="export">Esporta in Excel</string>
+    <string name="export_note">Tutti, o solo chi scegli</string>
+    <string name="excel_note">File .xls e .xlsx</string>
+    <string name="import_">Importa nel telefono</string>
+    <string name="import_note">Prima vedi che cosa cambia</string>
+    <string name="opening">Apro %s…</string>
+    <string name="opening_file">Apro il file…</string>
+    <string name="recent">File recenti</string>
+    <string name="recent_empty">Qui trovi i file che salvi o che apri.</string>
+    <string name="recent_saved">%1$s, salvato %2$s</string>
+    <string name="recent_opened">%1$s, aperto %2$s</string>
+    <string name="recent_old">Da una vecchia versione dell’app</string>
+    <string name="today">oggi</string>
+    <string name="yesterday">ieri</string>
+    <string name="on_day">il %s</string>
+    <string name="on_day_vowel">l’%s</string>
+    <string name="recent_forget">Togli da questo elenco</string>
+    <string name="no_internet">L’app non usa internet. I contatti stanno solo nel telefono e nei tuoi file.</string>
+    <plurals name="contacts">
+        <item quantity="one">%d contatto</item>
+        <item quantity="many">%d contatti</item>
+        <item quantity="other">%d contatti</item>
+    </plurals>
+
+    <!-- Telefono -->
+    <string name="select_all">Seleziona tutti</string>
+    <string name="select_none">Deseleziona</string>
+    <plurals name="search_contacts">
+        <item quantity="one">Cerca in %d contatto</item>
+        <item quantity="many">Cerca tra %d contatti</item>
+        <item quantity="other">Cerca tra %d contatti</item>
+    </plurals>
+    <string name="search_clear">Cancella la ricerca</string>
+    <string name="search_nobody">Nessuno corrisponde a «%s».</string>
+    <string name="pick_for_excel">Tocca chi vuoi copiare in Excel</string>
+    <string name="pick_for_file">Tocca chi vuoi aggiungere al file</string>
+    <plurals name="picked">
+        <item quantity="one">%1$d scelto su %2$d</item>
+        <item quantity="many">%1$d scelti su %2$d</item>
+        <item quantity="other">%1$d scelti su %2$d</item>
+    </plurals>
+    <string name="picked_place">numero %d nel file</string>
+    <string name="pick_next">Scegli anche il prossimo</string>
+    <string name="new_file_note">File nuovo. La cartella la scegli dopo.</string>
+    <string name="file_format">Formato del file</string>
+    <string name="format_xlsx">Per Excel, Fogli Google e tutto ciò che è recente</string>
+    <string name="format_xls">Per Excel fino al 2003</string>
+    <string name="export_all">Esporta tutti i contatti</string>
+    <string name="export_all_note">Sono %d. Nel telefono non cambia nulla.</string>
+    <plurals name="export_some">
+        <item quantity="one">Esporta %d contatto</item>
+        <item quantity="many">Esporta %d contatti</item>
+        <item quantity="other">Esporta %d contatti</item>
+    </plurals>
+    <string name="export_some_note">Nel telefono non cambia nulla.</string>
+    <string name="add_none">Ancora nessuno</string>
+    <string name="add_none_note">Scegli chi vuoi aggiungere al file.</string>
+    <plurals name="add_some">
+        <item quantity="one">Aggiungi %d contatto</item>
+        <item quantity="many">Aggiungi %d contatti</item>
+        <item quantity="other">Aggiungi %d contatti</item>
+    </plurals>
+    <string name="add_some_note">Alle righe di %s</string>
+    <string name="saving">Salvo…</string>
+    <string name="letters">Vai a una lettera</string>
+    <string name="phone_empty">Nel telefono non c’è ancora nessun numero.</string>
+    <string name="new_file_name">contatti-%s</string>
+
+    <string name="new_file_day">d-MMMM</string>
+
+    <!-- Permesso -->
+    <string name="permission_title">L’app può leggere i tuoi contatti?</string>
+    <string name="permission_text">Le servono per scriverli in Excel, e per vedere chi c’è già prima di importare. Dal telefono non escono: l’app non ha accesso a internet.</string>
+    <string name="permission_file_text">Così prima di importare vedi chi c’è già.</string>
+    <string name="permission_allow">Consenti</string>
+    <string name="permission_settings">Apri le impostazioni</string>
+    <string name="permission_settings_text">Si dà dalle impostazioni: apri Autorizzazioni, poi Contatti.</string>
+
+    <!-- Eliminare dal telefono -->
+    <plurals name="delete_menu">
+        <item quantity="one">Elimina %d contatto dal telefono</item>
+        <item quantity="many">Elimina %d contatti dal telefono</item>
+        <item quantity="other">Elimina %d contatti dal telefono</item>
+    </plurals>
+    <plurals name="delete_title">
+        <item quantity="one">Eliminare %d contatto dal telefono?</item>
+        <item quantity="many">Eliminare %d contatti dal telefono?</item>
+        <item quantity="other">Eliminare %d contatti dal telefono?</item>
+    </plurals>
+    <plurals name="delete_text">
+        <item quantity="one">Sparisce anche dal tuo account e dagli altri tuoi dispositivi. Se può servirti ancora, prima esportalo.</item>
+        <item quantity="many">Spariscono anche dal tuo account e dagli altri tuoi dispositivi. Se possono servirti ancora, prima esportali.</item>
+        <item quantity="other">Spariscono anche dal tuo account e dagli altri tuoi dispositivi. Se possono servirti ancora, prima esportali.</item>
+    </plurals>
+    <string name="delete">Elimina</string>
+    <string name="deleting">Elimino…</string>
+
+    <!-- File -->
+    <string name="add_row">Riga</string>
+    <string name="add_row_description">Aggiungi una riga</string>
+    <string name="add_row_typed">Scrivi a mano</string>
+    <string name="add_row_from_phone">Prendi dal telefono</string>
+    <plurals name="outcome_new">
+        <item quantity="one">nuovo</item>
+        <item quantity="many">nuovi</item>
+        <item quantity="other">nuovi</item>
+    </plurals>
+    <plurals name="outcome_number">
+        <item quantity="one">numero nuovo</item>
+        <item quantity="many">numeri nuovi</item>
+        <item quantity="other">numeri nuovi</item>
+    </plurals>
+    <plurals name="outcome_check">
+        <item quantity="one">da controllare</item>
+        <item quantity="many">da controllare</item>
+        <item quantity="other">da controllare</item>
+    </plurals>
+    <plurals name="outcome_present">
+        <item quantity="one">già presente</item>
+        <item quantity="many">già presenti</item>
+        <item quantity="other">già presenti</item>
+    </plurals>
+    <plurals name="outcome_unknown">
+        <item quantity="one">contatto</item>
+        <item quantity="many">contatti</item>
+        <item quantity="other">contatti</item>
+    </plurals>
+    <plurals name="group_new_note">
+        <item quantity="one">entra in rubrica</item>
+        <item quantity="many">entrano in rubrica</item>
+        <item quantity="other">entrano in rubrica</item>
+    </plurals>
+    <plurals name="group_number_note">
+        <item quantity="one">per chi hai già</item>
+        <item quantity="many">per chi hai già</item>
+        <item quantity="other">per chi hai già</item>
+    </plurals>
+    <plurals name="group_check_note">
+        <item quantity="one">da solo non si importa</item>
+        <item quantity="many">da soli non si importano</item>
+        <item quantity="other">da soli non si importano</item>
+    </plurals>
+    <plurals name="group_present_note">
+        <item quantity="one">non cambia</item>
+        <item quantity="many">non cambiano</item>
+        <item quantity="other">non cambiano</item>
+    </plurals>
+    <plurals name="group_unknown_note">
+        <item quantity="one">in questo file</item>
+        <item quantity="many">in questo file</item>
+        <item quantity="other">in questo file</item>
+    </plurals>
+    <string name="group_choose">Importa tutti questi</string>
+    <string name="row_new_contact">Contatto nuovo</string>
+    <string name="row_skipped">Nuovo, ma non lo importi</string>
+    <string name="row_number_skipped">Questo numero non lo importi</string>
+    <string name="row_besides">oltre a %s</string>
+    <string name="row_other_name">Numero già salvato come %s</string>
+    <string name="row_repeated">Uguale a una riga più su</string>
+    <string name="row_no_number">Manca il numero</string>
+    <string name="row_no_name">Manca il nome</string>
+    <string name="row_import">Importa %s</string>
+    <string name="row_edit">Modifica</string>
+    <string name="row_remove">Togli dal file</string>
+    <string name="row_removed">Riga tolta</string>
+    <string name="undo">Annulla</string>
+    <string name="unsaved">Modifiche non salvate</string>
+    <string name="sheet_empty">In questo file non c’è più nessuna riga.</string>
+    <string name="account_of">Account %s</string>
+    <string name="account_phone">Questo telefono</string>
+    <string name="account_phone_note">In nessun account</string>
+    <string name="account_title">Dove li metto?</string>
+    <string name="book_grows">La rubrica passa da %1$d a %2$d.</string>
+    <string name="book_stays">La rubrica resta di %d.</string>
+    <plurals name="import_some">
+        <item quantity="one">Importa %d contatto</item>
+        <item quantity="many">Importa %d contatti</item>
+        <item quantity="other">Importa %d contatti</item>
+    </plurals>
+    <plurals name="import_new">
+        <item quantity="one">%d nuovo</item>
+        <item quantity="many">%d nuovi</item>
+        <item quantity="other">%d nuovi</item>
+    </plurals>
+    <plurals name="import_numbers">
+        <item quantity="one">%d numero</item>
+        <item quantity="many">%d numeri</item>
+        <item quantity="other">%d numeri</item>
+    </plurals>
+    <string name="and">%1$s e %2$s</string>
+    <string name="import_note_rest">%s. Il resto non cambia.</string>
+    <string name="import_none">Sono già tutti nel telefono</string>
+    <string name="import_none_selected">Nessuna riga scelta</string>
+    <string name="importing">Importo: %1$d di %2$d</string>
+    <string name="importing_stop">Ferma</string>
+    <string name="loading">Leggo i contatti…</string>
+    <plurals name="saved_title">
+        <item quantity="one">%d contatto salvato</item>
+        <item quantity="many">%d contatti salvati</item>
+        <item quantity="other">%d contatti salvati</item>
+    </plurals>
+    <string name="open_with">Apri</string>
+    <string name="leave_title">Salvare le modifiche?</string>
+    <string name="leave_text">Hai cambiato %s e non l’hai ancora salvato.</string>
+    <string name="leave_discard">Non salvare</string>
+
+    <!-- Modifica di una riga -->
+    <string name="editor_new">Riga nuova</string>
+    <string name="editor_edit">Modifica la riga</string>
+    <string name="field_name">Nome</string>
+    <string name="field_number">Numero</string>
+    <string name="field_label">Tipo, per esempio Lavoro</string>
+
+    <!-- Dopo l'importazione -->
+    <plurals name="added_people">
+        <item quantity="one">%d contatto</item>
+        <item quantity="many">%d contatti</item>
+        <item quantity="other">%d contatti</item>
+    </plurals>
+    <string name="added_title">Aggiunti: %s</string>
+    <string name="added_nothing">Non è entrato nessuno</string>
+    <plurals name="added_refused">
+        <item quantity="one">Android ha rifiutato %d riga: è ancora nel file.</item>
+        <item quantity="many">Android ha rifiutato %d righe: sono ancora nel file.</item>
+        <item quantity="other">Android ha rifiutato %d righe: sono ancora nel file.</item>
+    </plurals>
+    <string name="added_undo">Annulla l’importazione</string>
+    <string name="undoing">Annullo…</string>
+
+    <!-- Come funziona -->
+    <string name="about_phone">Il giallo è il telefono</string>
+    <string name="about_phone_text">I contatti che scegli passano nel verde. È una copia: qui non cambia nulla.</string>
+    <string name="about_import">Importare aggiunge soltanto</string>
+    <string name="about_import_text">Entra chi manca, ed entrano i numeri nuovi di chi hai già. Nessun contatto viene cambiato o cancellato, e prima vedi che cosa succede riga per riga.</string>
+    <string name="about_file">Il verde è il file</string>
+    <string name="about_file_text">Una riga per ogni numero. L’app apre anche i fogli fatti da altri, se hanno una colonna con i nomi e una con i numeri.</string>
+    <string name="about_private">Niente internet</string>
+    <string name="about_private_text">L’app non ha il permesso di collegarsi, ed è Android a garantirlo. Niente pubblicità, niente statistiche, nessun account da creare.</string>
+    <string name="about_version">Versione %s</string>
+    <string name="about_version_text">Un progetto personale, scritto in Kotlin con Jetpack Compose.</string>
+    <string name="about_code">Codice sorgente</string>
+    <string name="about_licenses">Licenze</string>
+    <string name="about_licenses_note">Quello che l’app usa, fatto da altri</string>
+
+    <!-- Problemi -->
+    <string name="trouble_open">Non riesco ad aprire %s</string>
+    <string name="trouble_save">Non ho potuto salvare %s</string>
+    <string name="trouble_not_excel">Non è un file di Excel.</string>
+    <string name="trouble_password">È protetto da una password. Aprilo in Excel, salvalo senza password e riprova.</string>
+    <string name="trouble_no_numbers">Dentro non ci sono numeri di telefono. L’app cerca una colonna con i nomi e una con i numeri.</string>
+    <string name="trouble_cannot_open">Il file è rovinato, o non è più dov’era.</string>
+    <string name="no_viewer_title">Qui nessuna app apre i fogli di calcolo</string>
+    <string name="no_viewer_text">Il file è salvato. Per guardarci dentro serve un’app come Fogli Google, oppure condividilo con il computer.</string>
+    <string name="trouble_cannot_save">Forse è finito lo spazio, o quella cartella non accetta file nuovi. Prova con un’altra.</string>
+</resources>

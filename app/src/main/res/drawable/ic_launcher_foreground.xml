@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Una persona che passando la riva diventa sei celle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00553A"
+        android:pathData="M54,30a11,11 0,0 0,0 22zM54,56a22,22 0,0 0,-22 22h22z" />
+    <path
+        android:fillColor="#FFCF1F"
+        android:pathData="M54,30h10v10h-10zM54,42h10v10h-10zM54,56h10v10h-10zM66,56h10v10h-10zM54,68h10v10h-10zM66,68h10v10h-10z" />
+</vector>
